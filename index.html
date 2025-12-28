@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kost Ananda | Nyaman & Strategis</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f9fafb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #6366f1, #4f46e5);
+      color: white;
+      padding: 90px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 30px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      margin-bottom: 12px;
+      padding-left: 22px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #4f46e5;
+      font-weight: bold;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 32px;
+      background: #4f46e5;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #4338ca;
+    }
+
+    footer {
+      background: #111827;
+      color: #d1d5db;
+      text-align: center;
+      padding: 35px 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>Kost Ananda</h1>
+    <p>Hunian nyaman, aman, dan strategis untuk mahasiswa & pekerja</p>
+    <a href="#kontak" class="btn">Hubungi Kami</a>
+  </header>
+
+  <!-- TENTANG -->
+  <section>
+    <h2>Tentang Kost Ananda</h2>
+    <div class="card">
+      <p>
+        Kost Ananda adalah hunian yang mengutamakan kenyamanan, kebersihan,
+        dan keamanan. Lokasi strategis dekat kampus, tempat kerja,
+        serta fasilitas umum, cocok untuk kamu yang ingin tinggal tenang
+        seperti di rumah sendiri.
+      </p>
+    </div>
+  </section>
+
+  <!-- FASILITAS -->
+  <section>
+    <h2>Fasilitas</h2>
+    <div class="grid">
+      <div class="card">
+        <ul>
+          <li>Kamar bersih & nyaman</li>
+          <li>Kamar mandi dalam</li>
+          <li>WiFi cepat</li>
+          <li>Listrik & air lancar</li>
+        </ul>
+      </div>
+      <div class="card">
+        <ul>
+          <li>Parkir luas & aman</li>
+          <li>Dapur bersama</li>
+          <li>CCTV 24 jam</li>
+          <li>Lingkungan tenang</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- HARGA -->
+  <section>
+    <h2>Harga & Tipe Kamar</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Kamar Standar</h3>
+        <p>Mulai dari <strong>Rp700.000 / bulan</strong></p>
+      </div>
+      <div class="card">
+        <h3>Kamar Premium</h3>
+        <p>Mulai dari <strong>Rp1.000.000 / bulan</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak">
+    <h2>Kontak Kami</h2>
+    <div class="card">
+      <p><strong>Alamat:</strong> Jl. Contoh Alamat Kost Ananda</p>
+      <p><strong>WhatsApp:</strong> 08xxxxxxxxxx</p>
+      <p><strong>Email:</strong> kostananda@gmail.com</p>
+      <a href="https://wa.me/628xxxxxxxxxx" class="btn">Chat WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Kost Ananda. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
